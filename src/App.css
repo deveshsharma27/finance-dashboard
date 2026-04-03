@@ -808,16 +808,37 @@ body {
   .balance-amount { font-size:2rem; }
   .summary-cards { grid-template-columns:1fr; gap:12px; }
   .insight-cards-grid { grid-template-columns:1fr; }
-  .txn-toolbar { flex-direction:column; align-items:stretch; }
-  .txn-toolbar-left { flex-direction:column; }
-  .txn-toolbar-right { justify-content:flex-end; }
-  .search-box { min-width:100%; }
-  .filter-group select { width:100%; }
-  .date-filter { flex-wrap:wrap; }
-  .date-filter input { flex:1; min-width:0; }
-  .txn-table th:nth-child(n+4),.txn-table td:nth-child(n+4) { display:none; }
-  .txn-table th:last-child,.txn-table td:last-child { display:table-cell; }
-  .insights-charts-row { grid-template-columns:1fr; }
+ .txn-toolbar          { flex-direction: column; align-items: stretch; }
+  .txn-toolbar-left     { flex-direction: column; gap: 8px; width: 100%; }
+  .txn-toolbar-right    { justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
+
+  .search-box           { width: 100%; min-width: 0; }
+
+  .filter-group         { width: 100%; }
+  .filter-group select  { width: 100%; box-sizing: border-box; }
+
+  .date-filter          { flex-direction: column; gap: 6px; width: 100%; }
+  .date-sep             { display: none; }
+  .date-filter input    { width: 100%; min-width: 0; box-sizing: border-box; }
+
+  .transactions-section { min-width: 0; width: 100%; overflow: hidden; }
+
+  .txn-table-wrapper    { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  .txn-table            { min-width: 0; width: 100%; }
+
+  .txn-table th:nth-child(3), .txn-table td:nth-child(3),
+  .txn-table th:nth-child(4), .txn-table td:nth-child(4) { display: none; }
+  .txn-table th:last-child,   .txn-table td:last-child   { display: table-cell; }
+
+  .txn-table th         { padding: 10px; font-size: 0.65rem; }
+  .txn-table td         { padding: 11px 10px; font-size: 0.8rem; }
+  .txn-desc             { max-width: 120px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  .pagination           { flex-wrap: wrap; gap: 5px; margin-top: 14px; }
+  .pagination-pages     { flex-wrap: wrap; justify-content: center; gap: 3px; }
+  .page-btn             { width: 30px; height: 30px; font-size: 0.78rem; }
+
+  .insights-charts-row  { grid-template-columns: 1fr; }
 }
 
 /* Scrollbar */
